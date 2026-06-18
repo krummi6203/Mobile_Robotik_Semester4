@@ -1,0 +1,6 @@
+float64 x_var
+float64 y_var
+float64 yaw_var
+---
+bool success
+string message

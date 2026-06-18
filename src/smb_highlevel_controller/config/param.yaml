@@ -1,0 +1,5 @@
+/smb_highlevel_controller:
+  ros__parameters:
+    queueSize: 10
+    topicName: /scan
+    P_Gain: 10.0
